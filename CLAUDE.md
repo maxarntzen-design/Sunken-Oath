@@ -10,7 +10,7 @@ Besitzer: Max Arntzen. Antworten auf Deutsch, kurz, Tabellen mit klaren Beschrif
 | `testlabor/index.html` | Testlabor für Freunde mit „⬇ Feedback exportieren“ (.md) |
 | `.nojekyll` | Für GitHub Pages, nicht löschen |
 
-Lokaler Ordner bei Max: `~/Claude Games Max/Sunken Oath` (nicht mit Git verbunden, nur Arbeitskopie).
+Lokaler Ordner bei Max: `~/Claude Games Max/Sunken Oath` – ist seit 03.12.2026 ein Git-Repository (`.git` im Ordner, `origin` = dieses Repo).
 Freunde-Link (GitHub Pages, Branch `main`): https://maxarntzen-design.github.io/Sunken-Oath/
 
 ## Hochladen (gilt ab 03.12.2026)
@@ -18,7 +18,7 @@ Freunde-Link (GitHub Pages, Branch `main`): https://maxarntzen-design.github.io/
 2. **`main` nur auf Zuruf** („als neue main“, „übernimm nach main“). `main` ist die Version, die alle Freunde sehen.
 3. **Vor jedem Upload prüfen:** lädt ohne Fehler, Layout-Screenshots 360/390/412 px und Desktop, Export im Testlabor funktioniert. Ungeprüftes nie hochladen.
 4. Nach dem Upload: Branch-Name, Link und „Geprüft / Nicht geprüft“ melden (Handy, Gefühl, Ton immer als nicht geprüft).
-5. Neue Version zusätzlich in Max' lokalen Ordner legen, wenn er verbunden ist.
+5. Ablauf mit lokalem Ordner (wenn verbunden): Arbeiten im Ordner → Commit im Ordner → Hochladen aus der Cloud-Kopie (Claudes GitHub-Verbindung; aus dem Ordner selbst gibt es keinen Login) → im Ordner `git fetch` und auf den neuen Stand wechseln, damit Ordner und GitHub gleich sind. Hochladen ohne verbundenen Ordner: direkt aus der Cloud-Kopie.
 6. Nichts löschen, keine Force-Pushes.
 
 ## Inhaltsregeln
